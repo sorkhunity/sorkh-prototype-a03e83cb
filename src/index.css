@@ -1,97 +1,60 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@layer base {
-  :root {
-    --brand-dominant: #02321F;
-    --brand-secondary: #D79B05;
-    --brand-accent: #FFFBE6;
-    --brand-support: #2E3641;
-  }
+:root {
+  --brand-dominant: #02321F;
+  --brand-secondary: #D79B05;
+  --brand-accent: #FFFBE6;
+  --brand-extra: #2E3641;
+}
 
-  body {
-    background-color: #02321F;
-    color: #FFFBE6;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    direction: rtl;
-    text-align: right;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  direction: rtl;
+  background-color: #02321F;
+  color: #FFFBE6;
+  margin: 0;
+  padding: 0;
 }
 
 .bg-dominant {
   background-color: #02321F;
 }
+
+.bg-secondary-theme {
+  background-color: #D79B05;
+}
+
+.bg-accent-theme {
+  background-color: #FFFBE6;
+}
+
+.bg-extra-theme {
+  background-color: #2E3641;
+}
+
 .text-dominant {
   color: #02321F;
 }
-.border-dominant {
-  border-color: #02321F;
-}
 
-.bg-secondary-custom {
-  background-color: #D79B05;
-}
-.text-secondary-custom {
+.text-secondary-theme {
   color: #D79B05;
 }
-.border-secondary-custom {
-  border-color: #D79B05;
-}
 
-.bg-accent-custom {
-  background-color: #FFFBE6;
-}
-.text-accent-custom {
+.text-accent-theme {
   color: #FFFBE6;
-}
-
-.bg-support-custom {
-  background-color: #2E3641;
-}
-.text-support-custom {
-  color: #2E3641;
-}
-
-/* Professional high-end UI Polish Utilities */
-.glass-panel {
-  background: rgba(46, 54, 65, 0.88);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(215, 155, 5, 0.3);
-}
-
-.glass-panel-dark {
-  background: rgba(2, 50, 31, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(215, 155, 5, 0.4);
-}
-
-.shadow-custom-card {
-  box-shadow: 0 12px 30px -6px rgba(0, 0, 0, 0.35), 0 4px 12px -4px rgba(215, 155, 5, 0.15);
-}
-
-.shadow-custom-hover {
-  box-shadow: 0 22px 40px -8px rgba(0, 0, 0, 0.45), 0 10px 20px -6px rgba(215, 155, 5, 0.25);
-}
-
-.transition-smooth {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
 }
 ::-webkit-scrollbar-track {
   background: #02321F;
 }
 ::-webkit-scrollbar-thumb {
   background: #D79B05;
-  border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #FFFBE6;
+  border-radius: 4px;
 }

@@ -6,52 +6,48 @@
   --brand-dominant: #D89A02;
   --brand-secondary: #FFFBE7;
   --brand-accent: #2F363F;
-  --brand-muted: #2F363F;
+  --brand-supporting: #2F363F;
 }
 
 body {
-  background-color: var(--brand-dominant);
-  color: #2F363F;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--brand-dominant);
+  color: var(--brand-accent);
   direction: rtl;
-  text-align: right;
-  margin: 0;
-  padding: 0;
-  min-height: 100vh;
 }
 
-/* Custom utility bindings for the 60/30/10 brand theme */
 .bg-brand-dominant {
-  background-color: #D89A02 !important;
-}
-.bg-brand-secondary {
-  background-color: #FFFBE7 !important;
-}
-.bg-brand-accent {
-  background-color: #2F363F !important;
-}
-.text-brand-accent {
-  color: #2F363F !important;
-}
-.text-brand-dominant {
-  color: #D89A02 !important;
-}
-.border-brand-accent {
-  border-color: #2F363F !important;
-}
-.border-brand-secondary {
-  border-color: #FFFBE7 !important;
+  background-color: #D89A02;
 }
 
-/* Scrollbar styling */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+.bg-brand-secondary {
+  background-color: #FFFBE7;
 }
-::-webkit-scrollbar-track {
-  background: #D89A02;
+
+.bg-brand-accent {
+  background-color: #2F363F;
 }
-::-webkit-scrollbar-thumb {
-  background: #2F363F;
-  border-radius: 4px;
+
+.bg-brand-supporting {
+  background-color: #2F363F;
+}
+
+.text-brand-dominant {
+  color: #D89A02;
+}
+
+.text-brand-secondary {
+  color: #FFFBE7;
+}
+
+.text-brand-accent {
+  color: #2F363F;
+}
+
+.text-brand-supporting {
+  color: #2F363F;
+}
+
+.border-brand {
+  border-color: #2F363F;
 }

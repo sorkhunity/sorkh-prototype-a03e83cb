@@ -202,7 +202,7 @@ export default function App() {
         {currentTab === 'dashboard' && (
           <div className="space-y-8 animate-fadeIn">
             {/* Hero Banner with Image */}
-            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-l from-[#D89A02] to-[#FFFBE7] text-white p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="relative rounded-3xl overflow-hidden bg-[#013220] text-white p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 border border-[#D89A02]/30">
               <div className="absolute inset-0 opacity-15 bg-cover bg-center mix-blend-overlay" style={{ backgroundImage: `url('/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg')` }} />
               <div className="relative z-10 max-w-2xl space-y-4">
                 <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur px-3 py-1 rounded-full text-xs font-semibold">

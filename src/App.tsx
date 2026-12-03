@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import userImageN from './assets/user-image-b2aa39403356447aade0ab939b02753f-1';
 import { 
   Sparkles, BookOpen, Layers, DollarSign, User, Award, CheckCircle2, 
   ArrowRight, ArrowLeft, Play, FileText, ChevronDown, ChevronUp, Plus, 

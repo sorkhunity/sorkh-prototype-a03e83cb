@@ -114,25 +114,25 @@ export default function App() {
   const currentCampaign = campaigns.find(c => c.id === selectedCampaignId) || campaigns[0];
 
   return (
-    <div className="min-h-dvh flex flex-col bg-[#F4F6F8] text-[#00838F] font-sans selection:bg-[#00BCD4]/30" dir="rtl">
+    <div className="min-h-dvh flex flex-col bg-[#FFFBE7] text-[#D89A02] font-sans selection:bg-[#FFFBE7]/30" dir="rtl">
       {/* Skip to Content for Accessibility */}
       <a 
         href="#main-content" 
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:right-4 focus:z-50 focus:bg-[#00BCD4] focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:right-4 focus:z-50 focus:bg-[#FFFBE7] focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg"
       >
         پرش به محتوای اصلی
       </a>
 
       {/* Toast Notification */}
       {toastMessage && (
-        <div aria-live="polite" className="fixed bottom-6 left-6 z-50 bg-[#00838F] text-white px-5 py-3 rounded-xl shadow-2xl flex items-center gap-3 animate-bounce">
-          <CheckCircle2 className="w-5 h-5 text-[#00BCD4]" />
+        <div aria-live="polite" className="fixed bottom-6 left-6 z-50 bg-[#D89A02] text-white px-5 py-3 rounded-xl shadow-2xl flex items-center gap-3 animate-bounce">
+          <CheckCircle2 className="w-5 h-5 text-[#FFFBE7]" />
           <span className="text-sm font-medium">{toastMessage}</span>
         </div>
       )}
 
       {/* Top Navbar */}
-      <header className="bg-[#00BCD4] text-white shadow-md sticky top-0 z-40">
+      <header className="bg-[#FFFBE7] text-white shadow-md sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center font-black text-xl shadow-inner ring-2 ring-white/30 animate-pulse">
@@ -148,25 +148,25 @@ export default function App() {
           <nav className="hidden md:flex items-center gap-1 bg-white/10 p-1 rounded-xl">
             <button 
               onClick={() => setCurrentTab('dashboard')} 
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'dashboard' ? 'bg-white text-[#00838F] shadow' : 'hover:bg-white/10 text-white'}`}
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'dashboard' ? 'bg-white text-[#D89A02] shadow' : 'hover:bg-white/10 text-white'}`}
             >
               داشبورد هوشمند
             </button>
             <button 
               onClick={() => setCurrentTab('campaigns')} 
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'campaigns' ? 'bg-white text-[#00838F] shadow' : 'hover:bg-white/10 text-white'}`}
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'campaigns' ? 'bg-white text-[#D89A02] shadow' : 'hover:bg-white/10 text-white'}`}
             >
               مدیریت کمپین‌ها
             </button>
             <button 
               onClick={() => setCurrentTab('courses')} 
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'courses' ? 'bg-white text-[#00838F] shadow' : 'hover:bg-white/10 text-white'}`}
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'courses' ? 'bg-white text-[#D89A02] shadow' : 'hover:bg-white/10 text-white'}`}
             >
               آکادمی مینی‌دوره
             </button>
             <button 
               onClick={() => setCurrentTab('pricing')} 
-              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'pricing' ? 'bg-white text-[#00838F] shadow' : 'hover:bg-white/10 text-white'}`}
+              className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${currentTab === 'pricing' ? 'bg-white text-[#D89A02] shadow' : 'hover:bg-white/10 text-white'}`}
             >
               تعرفه‌ها و اشتراک
             </button>
@@ -178,14 +178,14 @@ export default function App() {
               <span className="px-2 text-white/80 hidden lg:inline">کاربر:</span>
               <button
                 onClick={() => { setCurrentUserKey('ali'); setToastMessage('حساب کاربری روی علی تنظیم شد'); }}
-                className={`px-2.5 py-1 rounded-lg font-medium transition-all ${currentUserKey === 'ali' ? 'bg-white text-[#00838F] shadow-sm' : 'text-white hover:bg-white/10'}`}
+                className={`px-2.5 py-1 rounded-lg font-medium transition-all ${currentUserKey === 'ali' ? 'bg-white text-[#D89A02] shadow-sm' : 'text-white hover:bg-white/10'}`}
                 title="تغییر به علی (کارآفرین پوشاک)"
               >
                 علی
               </button>
               <button
                 onClick={() => { setCurrentUserKey('sara'); setToastMessage('حساب کاربری روی سارا تنظیم شد'); }}
-                className={`px-2.5 py-1 rounded-lg font-medium transition-all ${currentUserKey === 'sara' ? 'bg-white text-[#00838F] shadow-sm' : 'text-white hover:bg-white/10'}`}
+                className={`px-2.5 py-1 rounded-lg font-medium transition-all ${currentUserKey === 'sara' ? 'bg-white text-[#D89A02] shadow-sm' : 'text-white hover:bg-white/10'}`}
                 title="تغییر به سارا (مدیر مارکتینگ)"
               >
                 سارا
@@ -205,11 +205,11 @@ export default function App() {
       </header>
 
       {/* Mobile Submenu Bar */}
-      <div className="md:hidden bg-white border-b border-[#00BCD4]/25 px-2 py-2 flex justify-around text-xs font-medium">
-        <button onClick={() => setCurrentTab('dashboard')} className={`p-2 rounded-lg ${currentTab === 'dashboard' ? 'text-[#00838F] font-bold bg-[#00BCD4]/10' : 'text-gray-600'}`}>داشبورد</button>
-        <button onClick={() => setCurrentTab('campaigns')} className={`p-2 rounded-lg ${currentTab === 'campaigns' ? 'text-[#00838F] font-bold bg-[#00BCD4]/10' : 'text-gray-600'}`}>کمپین‌ها</button>
-        <button onClick={() => setCurrentTab('courses')} className={`p-2 rounded-lg ${currentTab === 'courses' ? 'text-[#00838F] font-bold bg-[#00BCD4]/10' : 'text-gray-600'}`}>آموزش</button>
-        <button onClick={() => setCurrentTab('pricing')} className={`p-2 rounded-lg ${currentTab === 'pricing' ? 'text-[#00838F] font-bold bg-[#00BCD4]/10' : 'text-gray-600'}`}>تعرفه‌ها</button>
+      <div className="md:hidden bg-white border-b border-[#FFFBE7]/25 px-2 py-2 flex justify-around text-xs font-medium">
+        <button onClick={() => setCurrentTab('dashboard')} className={`p-2 rounded-lg ${currentTab === 'dashboard' ? 'text-[#D89A02] font-bold bg-[#FFFBE7]/10' : 'text-gray-600'}`}>داشبورد</button>
+        <button onClick={() => setCurrentTab('campaigns')} className={`p-2 rounded-lg ${currentTab === 'campaigns' ? 'text-[#D89A02] font-bold bg-[#FFFBE7]/10' : 'text-gray-600'}`}>کمپین‌ها</button>
+        <button onClick={() => setCurrentTab('courses')} className={`p-2 rounded-lg ${currentTab === 'courses' ? 'text-[#D89A02] font-bold bg-[#FFFBE7]/10' : 'text-gray-600'}`}>آموزش</button>
+        <button onClick={() => setCurrentTab('pricing')} className={`p-2 rounded-lg ${currentTab === 'pricing' ? 'text-[#D89A02] font-bold bg-[#FFFBE7]/10' : 'text-gray-600'}`}>تعرفه‌ها</button>
       </div>
 
       {/* Main Landmark */}
@@ -219,11 +219,11 @@ export default function App() {
         {currentTab === 'dashboard' && (
           <div className="space-y-8 animate-fadeIn">
             {/* Hero Banner with Image */}
-            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-l from-[#00838F] to-[#00BCD4] text-white p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="relative rounded-3xl overflow-hidden bg-gradient-to-l from-[#D89A02] to-[#FFFBE7] text-white p-6 sm:p-10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="absolute inset-0 opacity-15 bg-cover bg-center mix-blend-overlay" style={{ backgroundImage: `url('/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg')` }} />
               <div className="relative z-10 max-w-2xl space-y-4">
                 <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur px-3 py-1 rounded-full text-xs font-semibold">
-                  <Sparkles className="w-4 h-4 text-[#F4F6F8]" />
+                  <Sparkles className="w-4 h-4 text-[#FFFBE7]" />
                   <span>دستیار هوشمند فروش کمپینو</span>
                 </div>
                 <h1 className="text-2xl sm:text-4xl font-black tracking-tight leading-snug">
@@ -235,7 +235,7 @@ export default function App() {
                 <div className="pt-2 flex flex-wrap gap-3">
                   <button 
                     onClick={() => { setCurrentTab('campaigns'); setIsCreatingCampaign(true); }}
-                    className="bg-[#F4F6F8] text-[#00838F] hover:bg-white font-bold px-6 py-3 rounded-xl shadow-lg transition-all flex items-center gap-2"
+                    className="bg-[#FFFBE7] text-[#D89A02] hover:bg-white font-bold px-6 py-3 rounded-xl shadow-lg transition-all flex items-center gap-2"
                   >
                     <Plus className="w-5 h-5" />
                     <span>ساخت کمپین جدید با هوش مصنوعی</span>
@@ -259,57 +259,57 @@ export default function App() {
 
             {/* KPI Cards with Trend and Meaning */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#00BCD4]/20 flex flex-col justify-between">
+              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
                   <span className="text-sm font-medium">کمپین‌های فعال</span>
-                  <div className="w-10 h-10 rounded-xl bg-[#00BCD4]/10 text-[#00838F] flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#D89A02] flex items-center justify-center">
                     <Layers className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#00838F]">{campaigns.filter(c => c.status === 'active').length}</span>
+                  <span className="text-3xl font-black text-[#D89A02]">{campaigns.filter(c => c.status === 'active').length}</span>
                   <span className="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+۲ کمپین این ماه</span>
                 </div>
                 <p className="text-xs text-gray-500 mt-2">رشد پایداری در جذب مشتریان از طریق اینستاگرام و تلگرام</p>
               </div>
 
-              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#00BCD4]/20 flex flex-col justify-between">
+              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
                   <span className="text-sm font-medium">نرخ تبدیل قیف فروش</span>
-                  <div className="w-10 h-10 rounded-xl bg-[#00BCD4]/10 text-[#00838F] flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#D89A02] flex items-center justify-center">
                     <BarChart2 className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#00838F]">{conversionRate}%</span>
+                  <span className="text-3xl font-black text-[#D89A02]">{conversionRate}%</span>
                   <span className="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+۸.۴٪ نسبت به هفته پیش</span>
                 </div>
                 <p className="text-xs text-gray-500 mt-2">محاسبه دقیق از کل کمپین‌های معتبر (بدون احتساب پیش‌نویس‌ها)</p>
               </div>
 
-              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#00BCD4]/20 flex flex-col justify-between">
+              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
                   <span className="text-sm font-medium">امتیاز یادگیری (XP)</span>
-                  <div className="w-10 h-10 rounded-xl bg-[#00BCD4]/10 text-[#00838F] flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#D89A02] flex items-center justify-center">
                     <Award className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#00838F]">{currentUser.points}</span>
-                  <span className="text-xs font-semibold text-[#00838F] bg-[#00BCD4]/10 px-2 py-0.5 rounded-full">سطح پیشرفته</span>
+                  <span className="text-3xl font-black text-[#D89A02]">{currentUser.points}</span>
+                  <span className="text-xs font-semibold text-[#D89A02] bg-[#FFFBE7]/10 px-2 py-0.5 rounded-full">سطح پیشرفته</span>
                 </div>
                 <p className="text-xs text-gray-500 mt-2">نشانگر میزان تسلط شما بر تکینک‌های قلاب ذهنی و کپی‌رایتینگ</p>
               </div>
 
-              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#00BCD4]/20 flex flex-col justify-between">
+              <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
                   <span className="text-sm font-medium">مینی‌دوره‌های تکمیل‌شده</span>
-                  <div className="w-10 h-10 rounded-xl bg-[#00BCD4]/10 text-[#00838F] flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#D89A02] flex items-center justify-center">
                     <BookOpen className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#00838F]">{currentUser.completedLessonsCount}</span>
+                  <span className="text-3xl font-black text-[#D89A02]">{currentUser.completedLessonsCount}</span>
                   <span className="text-xs font-semibold text-gray-600 bg-gray-100 px-2 py-0.5 rounded-full">از ۲۴ درس کل</span>
                 </div>
                 <p className="text-xs text-gray-500 mt-2">آموزش‌های کاربردی ۵ دقیقه‌ای برای رشد سریع استارتاپ</p>
@@ -317,13 +317,13 @@ export default function App() {
             </div>
 
             {/* Getting Started Checklist */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#00BCD4]/20">
+            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20">
               <div className="flex items-center justify-between mb-6">
                 <div>
-                  <h2 className="text-lg font-bold text-[#00838F]">چک‌لیست شروع سریع موفقیت</h2>
+                  <h2 className="text-lg font-bold text-[#D89A02]">چک‌لیست شروع سریع موفقیت</h2>
                   <p className="text-xs text-gray-500">گام‌های کلیدی برای تسلط کامل بر سیستم کمپینو و راه‌اندازی اولین فروش موفق</p>
                 </div>
-                <div className="text-xs font-bold text-[#00838F] bg-[#00BCD4]/15 px-3 py-1.5 rounded-xl">
+                <div className="text-xs font-bold text-[#D89A02] bg-[#FFFBE7]/15 px-3 py-1.5 rounded-xl">
                   ۳ از ۴ گام انجام شده (۷۵٪)
                 </div>
               </div>
@@ -353,15 +353,15 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#00BCD4]/10 border border-[#00BCD4]/30">
-                  <div className="w-7 h-7 rounded-full bg-[#00838F] text-white flex items-center justify-center font-bold text-sm">۴</div>
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#FFFBE7]/10 border border-[#FFFBE7]/30">
+                  <div className="w-7 h-7 rounded-full bg-[#D89A02] text-white flex items-center justify-center font-bold text-sm">۴</div>
                   <div className="flex-1">
-                    <h3 className="text-sm font-bold text-[#00838F]">انتشار سناریو روز اول در اینستاگرام یا تلگرام</h3>
+                    <h3 className="text-sm font-bold text-[#D89A02]">انتشار سناریو روز اول در اینستاگرام یا تلگرام</h3>
                     <p className="text-xs text-gray-600">کپی کردن متن هوشمند و قرار دادن آن در پلتفرم مد نظر برای جذب اولین لید</p>
                   </div>
                   <button 
                     onClick={() => setCurrentTab('campaigns')}
-                    className="text-xs font-bold bg-[#00838F] text-white px-4 py-2 rounded-xl hover:bg-[#005f6b] transition-all"
+                    className="text-xs font-bold bg-[#D89A02] text-white px-4 py-2 rounded-xl hover:bg-[#D89A02] transition-all"
                   >
                     اجرا و کپی متون
                   </button>
@@ -370,12 +370,12 @@ export default function App() {
             </div>
 
             {/* Recent Campaigns Preview */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#00BCD4]/20">
+            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20">
               <div className="flex items-center justify-between mb-6">
-                <h2 className="text-lg font-bold text-[#00838F]">آخرین کمپین‌های طراحی‌شده</h2>
+                <h2 className="text-lg font-bold text-[#D89A02]">آخرین کمپین‌های طراحی‌شده</h2>
                 <button 
                   onClick={() => setCurrentTab('campaigns')}
-                  className="text-xs font-bold text-[#00838F] hover:underline flex items-center gap-1"
+                  className="text-xs font-bold text-[#D89A02] hover:underline flex items-center gap-1"
                 >
                   <span>مشاهده همه کمپین‌ها</span>
                   <ArrowLeft className="w-4 h-4" />
@@ -384,10 +384,10 @@ export default function App() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {campaigns.slice(0, 2).map(camp => (
-                  <div key={camp.id} className="border border-[#00BCD4]/25 rounded-2xl p-5 hover:shadow-md transition-all bg-[#F4F6F8]/50 flex flex-col justify-between">
+                  <div key={camp.id} className="border border-[#FFFBE7]/25 rounded-2xl p-5 hover:shadow-md transition-all bg-[#FFFBE7]/50 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between mb-2">
-                        <span className="text-xs font-bold bg-[#00BCD4]/15 text-[#00838F] px-2.5 py-1 rounded-full">
+                        <span className="text-xs font-bold bg-[#FFFBE7]/15 text-[#D89A02] px-2.5 py-1 rounded-full">
                           {STATUS_LABELS[camp.status] || camp.status}
                         </span>
                         <span className="text-xs text-gray-500">{camp.createdAt}</span>
@@ -401,7 +401,7 @@ export default function App() {
                     </div>
                     <button
                       onClick={() => { setSelectedCampaignId(camp.id); setCurrentTab('campaigns'); }}
-                      className="w-full bg-[#00838F] text-white text-xs font-bold py-2.5 rounded-xl hover:bg-[#005f6b] transition-all flex items-center justify-center gap-2"
+                      className="w-full bg-[#D89A02] text-white text-xs font-bold py-2.5 rounded-xl hover:bg-[#D89A02] transition-all flex items-center justify-center gap-2"
                     >
                       <span>مشاهده سناریو ۷ روزه</span>
                       <ArrowLeft className="w-4 h-4" />
@@ -416,14 +416,14 @@ export default function App() {
         {/* ================= TAB 2: CAMPAIGNS ================= */}
         {currentTab === 'campaigns' && (
           <div className="space-y-6 animate-fadeIn">
-            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 bg-white p-6 rounded-3xl shadow-sm border border-[#00BCD4]/25">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 bg-white p-6 rounded-3xl shadow-sm border border-[#FFFBE7]/25">
               <div>
-                <h1 className="text-xl sm:text-2xl font-black text-[#00838F]">مدیریت و طراحی کمپین‌های فروش</h1>
+                <h1 className="text-xl sm:text-2xl font-black text-[#D89A02]">مدیریت و طراحی کمپین‌های فروش</h1>
                 <p className="text-xs sm:text-sm text-gray-500">طراحی اتوماتیک سناریوهای ۷ روزه با قلاب‌های ذهنی و متن‌های آماده کپی‌رایتینگ</p>
               </div>
               <button 
                 onClick={() => setIsCreatingCampaign(true)}
-                className="bg-[#00838F] hover:bg-[#005f6b] text-white font-bold px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-2"
+                className="bg-[#D89A02] hover:bg-[#D89A02] text-white font-bold px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-2"
               >
                 <Plus className="w-5 h-5" />
                 <span>ساخت کمپین جدید با هوش مصنوعی</span>
@@ -433,10 +433,10 @@ export default function App() {
             {/* Campaign Creator Modal / Panel */}
             {isCreatingCampaign && (
               <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-                <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#00BCD4]/30 space-y-6 animate-scaleIn">
+                <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#FFFBE7]/30 space-y-6 animate-scaleIn">
                   <div className="flex items-center justify-between">
-                    <h2 className="text-lg font-bold text-[#00838F] flex items-center gap-2">
-                      <Sparkles className="w-5 h-5 text-[#00BCD4]" />
+                    <h2 className="text-lg font-bold text-[#D89A02] flex items-center gap-2">
+                      <Sparkles className="w-5 h-5 text-[#FFFBE7]" />
                       <span>طراحی کمپین خودکار با هوش مصنوعی</span>
                     </h2>
                     <button 
@@ -463,7 +463,7 @@ export default function App() {
                         value={newTitle} 
                         onChange={e => setNewTitle(e.target.value)}
                         placeholder="مثال: کمپین فروش بهاره دوره آموزشی" 
-                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#00838F]"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#D89A02]"
                         required
                       />
                     </div>
@@ -476,7 +476,7 @@ export default function App() {
                         value={newProduct} 
                         onChange={e => setNewProduct(e.target.value)}
                         placeholder="مثال: پکیج مشاوره تخصصی بیزینس" 
-                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#00838F]"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#D89A02]"
                         required
                       />
                     </div>
@@ -487,7 +487,7 @@ export default function App() {
                         id="camp-budget-select"
                         value={newBudget} 
                         onChange={e => setNewBudget(e.target.value)}
-                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#00838F] bg-white"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#D89A02] bg-white"
                       >
                         <option value="budget_low">کم (زیر ۲ میلیون تومان)</option>
                         <option value="budget_medium">متوسط (۵ تا ۱۰ میلیون تومان)</option>
@@ -503,7 +503,7 @@ export default function App() {
                         value={newAudience} 
                         onChange={e => setNewAudience(e.target.value)}
                         placeholder="مثال: صاحبان کسب‌وکارهای اینستاگرامی" 
-                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#00838F]"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-[#D89A02]"
                       />
                     </div>
 
@@ -518,7 +518,7 @@ export default function App() {
                       <button 
                         type="submit" 
                         disabled={isGeneratingAI}
-                        className="bg-[#00838F] hover:bg-[#005f6b] text-white px-6 py-2.5 rounded-xl text-xs font-bold shadow-md transition-all flex items-center gap-2 disabled:opacity-50"
+                        className="bg-[#D89A02] hover:bg-[#D89A02] text-white px-6 py-2.5 rounded-xl text-xs font-bold shadow-md transition-all flex items-center gap-2 disabled:opacity-50"
                       >
                         {isGeneratingAI ? (
                           <>
@@ -527,7 +527,7 @@ export default function App() {
                           </>
                         ) : (
                           <>
-                            <Sparkles className="w-4 h-4 text-[#00BCD4]" />
+                            <Sparkles className="w-4 h-4 text-[#FFFBE7]" />
                             <span>تولید سناریو ۷ روزه</span>
                           </>
                         )}
@@ -541,17 +541,17 @@ export default function App() {
             {/* Campaign Selection Tabs & Details */}
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               {/* Left Column: List of Campaigns */}
-              <div className="bg-white rounded-3xl p-5 shadow-sm border border-[#00BCD4]/20 space-y-3">
-                <h3 className="text-sm font-bold text-[#00838F] px-2">لیست کمپین‌های شما ({campaigns.length})</h3>
+              <div className="bg-white rounded-3xl p-5 shadow-sm border border-[#FFFBE7]/20 space-y-3">
+                <h3 className="text-sm font-bold text-[#D89A02] px-2">لیست کمپین‌های شما ({campaigns.length})</h3>
                 <div className="space-y-2">
                   {campaigns.map(camp => (
                     <div 
                       key={camp.id}
                       onClick={() => setSelectedCampaignId(camp.id)}
-                      className={`p-4 rounded-2xl cursor-pointer transition-all border ${selectedCampaignId === camp.id ? 'bg-[#00BCD4]/10 border-[#00838F] shadow-xs' : 'bg-gray-50/50 border-gray-100 hover:bg-gray-100'}`}
+                      className={`p-4 rounded-2xl cursor-pointer transition-all border ${selectedCampaignId === camp.id ? 'bg-[#FFFBE7]/10 border-[#D89A02] shadow-xs' : 'bg-gray-50/50 border-gray-100 hover:bg-gray-100'}`}
                     >
                       <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-bold bg-white text-[#00838F] px-2 py-0.5 rounded-md border border-[#00BCD4]/30">
+                        <span className="text-xs font-bold bg-white text-[#D89A02] px-2 py-0.5 rounded-md border border-[#FFFBE7]/30">
                           {STATUS_LABELS[camp.status] || camp.status}
                         </span>
                         <span className="text-[11px] text-gray-400">{camp.createdAt}</span>
@@ -564,13 +564,13 @@ export default function App() {
               </div>
 
               {/* Right 2 Columns: Detailed Days View with Keyboard / Move Support */}
-              <div className="lg:col-span-2 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#00BCD4]/20 space-y-6">
+              <div className="lg:col-span-2 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
                 {currentCampaign ? (
                   <>
                     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-gray-100 pb-5">
                       <div>
                         <div className="flex items-center gap-2 mb-1">
-                          <span className="text-xs font-bold bg-[#00BCD4]/15 text-[#00838F] px-3 py-1 rounded-full">
+                          <span className="text-xs font-bold bg-[#FFFBE7]/15 text-[#D89A02] px-3 py-1 rounded-full">
                             {STATUS_LABELS[currentCampaign.status] || currentCampaign.status}
                           </span>
                           <span className="text-xs text-gray-400">تاریخ ساخت: {currentCampaign.createdAt}</span>
@@ -585,7 +585,7 @@ export default function App() {
                             navigator.clipboard?.writeText(currentCampaign.days.map(d => `روز ${d.day}: ${d.title}\n${d.copy}\n`).join('\n'));
                             setToastMessage('متن کامل کل کمپین کپی شد!');
                           }}
-                          className="bg-[#00BCD4]/15 hover:bg-[#00BCD4]/25 text-[#00838F] text-xs font-bold px-4 py-2.5 rounded-xl transition-all flex items-center gap-1.5"
+                          className="bg-[#FFFBE7]/15 hover:bg-[#FFFBE7]/25 text-[#D89A02] text-xs font-bold px-4 py-2.5 rounded-xl transition-all flex items-center gap-1.5"
                         >
                           <FileText className="w-4 h-4" />
                           <span>کپی کل سناریو</span>
@@ -602,7 +602,7 @@ export default function App() {
                     </div>
 
                     {/* Target Audience Note */}
-                    <div className="bg-[#00BCD4]/10 p-4 rounded-2xl text-xs text-[#00838F] flex items-center justify-between">
+                    <div className="bg-[#FFFBE7]/10 p-4 rounded-2xl text-xs text-[#D89A02] flex items-center justify-between">
                       <div>
                         <span className="font-bold">مخاطب هدف: </span>
                         <span>{currentCampaign.targetAudience}</span>
@@ -619,17 +619,17 @@ export default function App() {
 
                       <div className="space-y-3">
                         {currentCampaign.days.map((d, index) => (
-                          <div key={d.day} className="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-[#00BCD4] transition-all bg-gray-50/40">
+                          <div key={d.day} className="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-[#FFFBE7] transition-all bg-gray-50/40">
                             <div className="flex items-center justify-between mb-2">
                               <div className="flex items-center gap-2">
-                                <span className="w-7 h-7 rounded-xl bg-[#00838F] text-white flex items-center justify-center text-xs font-bold">
+                                <span className="w-7 h-7 rounded-xl bg-[#D89A02] text-white flex items-center justify-center text-xs font-bold">
                                   {d.day}
                                 </span>
                                 <h4 className="text-sm font-bold text-gray-900">{d.title}</h4>
                               </div>
 
                               <div className="flex items-center gap-2">
-                                <span className="text-xs bg-white text-[#00838F] px-2.5 py-1 rounded-lg border border-[#00BCD4]/30 font-medium">
+                                <span className="text-xs bg-white text-[#D89A02] px-2.5 py-1 rounded-lg border border-[#FFFBE7]/30 font-medium">
                                   {CHANNEL_LABELS[d.channel] || d.channel}
                                 </span>
 
@@ -666,7 +666,7 @@ export default function App() {
                                   navigator.clipboard?.writeText(d.copy);
                                   setToastMessage(`متن روز ${d.day} کپی شد!`);
                                 }}
-                                className="absolute top-2 left-2 bg-[#00BCD4]/10 hover:bg-[#00BCD4]/20 text-[#00838F] px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all"
+                                className="absolute top-2 left-2 bg-[#FFFBE7]/10 hover:bg-[#FFFBE7]/20 text-[#D89A02] px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all"
                               >
                                 کپی متن
                               </button>
@@ -689,12 +689,12 @@ export default function App() {
         {/* ================= TAB 3: COURSES ================= */}
         {currentTab === 'courses' && (
           <div className="space-y-6 animate-fadeIn">
-            <div className="bg-white p-6 rounded-3xl shadow-sm border border-[#00BCD4]/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div className="bg-white p-6 rounded-3xl shadow-sm border border-[#FFFBE7]/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
-                <h1 className="text-xl sm:text-2xl font-black text-[#00838F]">آکادمی مینی‌دوره‌های کاربردی</h1>
+                <h1 className="text-xl sm:text-2xl font-black text-[#D89A02]">آکادمی مینی‌دوره‌های کاربردی</h1>
                 <p className="text-xs sm:text-sm text-gray-500">آموزش‌های ویدیویی کوتاه و عملی برای تسلط بر مهندسی قلاب، کپی‌رایتینگ و قیف فروش</p>
               </div>
-              <div className="bg-[#00BCD4]/15 text-[#00838F] px-4 py-2 rounded-xl text-xs font-bold">
+              <div className="bg-[#FFFBE7]/15 text-[#D89A02] px-4 py-2 rounded-xl text-xs font-bold">
                 مجموع امتیاز کسب‌شده: {currentUser.points} XP
               </div>
             </div>
@@ -702,7 +702,7 @@ export default function App() {
             {/* Courses Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {MINI_COURSES.map(course => (
-                <div key={course.id} className="bg-white rounded-3xl overflow-hidden border border-[#00BCD4]/25 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                <div key={course.id} className="bg-white rounded-3xl overflow-hidden border border-[#FFFBE7]/25 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
                   <div>
                     <div className="h-44 relative overflow-hidden">
                       <img src={course.image} alt={course.title} className="w-full h-full object-cover" />
@@ -729,7 +729,7 @@ export default function App() {
                           <span>{course.progress}%</span>
                         </div>
                         <div className="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
-                          <div className="bg-[#00BCD4] h-full rounded-full transition-all" style={{ width: `${course.progress}%` }} />
+                          <div className="bg-[#FFFBE7] h-full rounded-full transition-all" style={{ width: `${course.progress}%` }} />
                         </div>
                       </div>
                     </div>
@@ -738,7 +738,7 @@ export default function App() {
                   <div className="p-5 pt-0">
                     <button
                       onClick={() => setActiveCourseId(course.id)}
-                      className="w-full bg-[#00838F] hover:bg-[#005f6b] text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2"
+                      className="w-full bg-[#D89A02] hover:bg-[#D89A02] text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2"
                     >
                       <Play className="w-4 h-4 fill-white" />
                       <span>مشاهده دروس و تمرین‌ها</span>
@@ -754,10 +754,10 @@ export default function App() {
               if (!course) return null;
               return (
                 <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-                  <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-[#00BCD4]/30 space-y-6 max-h-[90vh] overflow-y-auto animate-scaleIn">
+                  <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-[#FFFBE7]/30 space-y-6 max-h-[90vh] overflow-y-auto animate-scaleIn">
                     <div className="flex items-center justify-between border-b border-gray-100 pb-4">
                       <div>
-                        <span className="text-xs font-bold text-[#00838F] bg-[#00BCD4]/15 px-3 py-1 rounded-full">{course.category}</span>
+                        <span className="text-xs font-bold text-[#D89A02] bg-[#FFFBE7]/15 px-3 py-1 rounded-full">{course.category}</span>
                         <h2 className="text-lg font-black text-gray-900 mt-1">{course.title}</h2>
                       </div>
                       <button 
@@ -789,7 +789,7 @@ export default function App() {
                             <p className="text-xs text-gray-600">{lesson.summary}</p>
 
                             <div className="bg-white p-3 rounded-xl border border-gray-100 space-y-1">
-                              <span className="text-[11px] font-bold text-[#00838F]">تمرین عملی:</span>
+                              <span className="text-[11px] font-bold text-[#D89A02]">تمرین عملی:</span>
                               <ul className="list-disc list-inside text-xs text-gray-700 space-y-1">
                                 {lesson.exercises.map((ex, i) => (
                                   <li key={i}>{ex}</li>
@@ -807,7 +807,7 @@ export default function App() {
                           setToastMessage('تبریک! پیشرفت درس ثبت شد.');
                           setActiveCourseId(null);
                         }}
-                        className="bg-[#00838F] hover:bg-[#005f6b] text-white px-6 py-3 rounded-xl text-xs font-bold transition-all"
+                        className="bg-[#D89A02] hover:bg-[#D89A02] text-white px-6 py-3 rounded-xl text-xs font-bold transition-all"
                       >
                         تایید و ثبت امتیاز
                       </button>
@@ -823,8 +823,8 @@ export default function App() {
         {currentTab === 'pricing' && (
           <div className="space-y-8 animate-fadeIn max-w-5xl mx-auto">
             <div className="text-center space-y-3">
-              <span className="text-xs font-bold bg-[#00BCD4]/15 text-[#00838F] px-4 py-1.5 rounded-full">تعرفه‌های شفاف و منصفانه</span>
-              <h1 className="text-2xl sm:text-4xl font-black text-[#00838F]">پلنی را انتخاب کنید که مناسب رشد استارتاپ شماست</h1>
+              <span className="text-xs font-bold bg-[#FFFBE7]/15 text-[#D89A02] px-4 py-1.5 rounded-full">تعرفه‌های شفاف و منصفانه</span>
+              <h1 className="text-2xl sm:text-4xl font-black text-[#D89A02]">پلنی را انتخاب کنید که مناسب رشد استارتاپ شماست</h1>
               <p className="text-sm text-gray-600 max-w-xl mx-auto">بدون نیاز به آژانس‌های مارکتینگ گران‌قیمت؛ کمپین‌های فروش حرفه‌ای را خودتان در چند دقیقه بسازید.</p>
             </div>
 
@@ -832,10 +832,10 @@ export default function App() {
               {PRICING_PLANS.map(plan => (
                 <div 
                   key={plan.id}
-                  className={`bg-white rounded-3xl p-6 sm:p-8 shadow-sm border flex flex-col justify-between relative transition-all ${plan.isPopular ? 'border-[#00838F] ring-2 ring-[#00BCD4]/30 shadow-xl scale-105' : 'border-[#00BCD4]/25'}`}
+                  className={`bg-white rounded-3xl p-6 sm:p-8 shadow-sm border flex flex-col justify-between relative transition-all ${plan.isPopular ? 'border-[#D89A02] ring-2 ring-[#FFFBE7]/30 shadow-xl scale-105' : 'border-[#FFFBE7]/25'}`}
                 >
                   {plan.badge && (
-                    <div className="absolute -top-3.5 right-6 bg-[#00838F] text-white text-xs font-bold px-4 py-1 rounded-full shadow-sm">
+                    <div className="absolute -top-3.5 right-6 bg-[#D89A02] text-white text-xs font-bold px-4 py-1 rounded-full shadow-sm">
                       {plan.badge}
                     </div>
                   )}
@@ -843,7 +843,7 @@ export default function App() {
                   <div className="space-y-4">
                     <h3 className="text-lg font-bold text-gray-900">{plan.name}</h3>
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl sm:text-4xl font-black text-[#00838F]">{plan.price}</span>
+                      <span className="text-3xl sm:text-4xl font-black text-[#D89A02]">{plan.price}</span>
                       <span className="text-xs text-gray-500 font-medium">{plan.period}</span>
                     </div>
 
@@ -860,7 +860,7 @@ export default function App() {
                   <div className="pt-8">
                     <button 
                       onClick={() => setToastMessage(`پلن «${plan.name}» با موفقیت فعال شد!`)}
-                      className={`w-full py-3.5 rounded-xl text-xs font-bold transition-all shadow-md ${plan.isPopular ? 'bg-[#00838F] hover:bg-[#005f6b] text-white' : 'bg-[#00BCD4]/15 hover:bg-[#00BCD4]/25 text-[#00838F]'}`}
+                      className={`w-full py-3.5 rounded-xl text-xs font-bold transition-all shadow-md ${plan.isPopular ? 'bg-[#D89A02] hover:bg-[#D89A02] text-white' : 'bg-[#FFFBE7]/15 hover:bg-[#FFFBE7]/25 text-[#D89A02]'}`}
                     >
                       {plan.id === 'free' ? 'شروع رایگان' : 'انتخاب و خرید اشتراک'}
                     </button>
@@ -870,8 +870,8 @@ export default function App() {
             </div>
 
             {/* FAQ Section */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#00BCD4]/20 space-y-4">
-              <h2 className="text-lg font-bold text-[#00838F]">سوالات متداول</h2>
+            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-4">
+              <h2 className="text-lg font-bold text-[#D89A02]">سوالات متداول</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
                 <div className="p-4 bg-gray-50 rounded-2xl space-y-1.5 border border-gray-100">
                   <h3 className="font-bold text-gray-900">آیا برای استفاده از کمپینو نیاز به دانش مارکتینگ است؟</h3>
@@ -888,11 +888,11 @@ export default function App() {
 
         {/* ================= TAB 5: PROFILE ================= */}
         {currentTab === 'profile' && (
-          <div className="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#00BCD4]/25 space-y-6 animate-fadeIn">
+          <div className="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/25 space-y-6 animate-fadeIn">
             <div className="flex items-center gap-4 border-b border-gray-100 pb-6">
-              <img src={currentUser.avatarUrl} alt={currentUser.name} className="w-20 h-20 rounded-2xl object-cover border-2 border-[#00BCD4]" />
+              <img src={currentUser.avatarUrl} alt={currentUser.name} className="w-20 h-20 rounded-2xl object-cover border-2 border-[#FFFBE7]" />
               <div>
-                <span className="text-xs font-bold text-[#00838F] bg-[#00BCD4]/15 px-3 py-1 rounded-full">{currentUser.roleTitle}</span>
+                <span className="text-xs font-bold text-[#D89A02] bg-[#FFFBE7]/15 px-3 py-1 rounded-full">{currentUser.roleTitle}</span>
                 <h1 className="text-2xl font-black text-gray-900 mt-1">{currentUser.name}</h1>
                 <p className="text-xs text-gray-500">استارتاپ: {currentUser.startupName}</p>
               </div>
@@ -910,12 +910,12 @@ export default function App() {
               </div>
 
               <div className="grid grid-cols-2 gap-4">
-                <div className="p-4 bg-[#00BCD4]/10 rounded-2xl border border-[#00BCD4]/30 text-center">
-                  <span className="block text-2xl font-black text-[#00838F]">{currentUser.points}</span>
+                <div className="p-4 bg-[#FFFBE7]/10 rounded-2xl border border-[#FFFBE7]/30 text-center">
+                  <span className="block text-2xl font-black text-[#D89A02]">{currentUser.points}</span>
                   <span className="text-gray-600 font-medium">امتیاز یادگیری (XP)</span>
                 </div>
-                <div className="p-4 bg-[#00BCD4]/10 rounded-2xl border border-[#00BCD4]/30 text-center">
-                  <span className="block text-2xl font-black text-[#00838F]">{currentUser.completedLessonsCount}</span>
+                <div className="p-4 bg-[#FFFBE7]/10 rounded-2xl border border-[#FFFBE7]/30 text-center">
+                  <span className="block text-2xl font-black text-[#D89A02]">{currentUser.completedLessonsCount}</span>
                   <span className="text-gray-600 font-medium">درس تکمیل‌شده</span>
                 </div>
               </div>
@@ -928,13 +928,13 @@ export default function App() {
                   setCurrentUserKey(nextKey);
                   setToastMessage(`حساب کاربری به ${USERS_DATA[nextKey].name} تغییر یافت.`);
                 }}
-                className="bg-[#00BCD4]/15 text-[#00838F] hover:bg-[#00BCD4]/25 px-5 py-2.5 rounded-xl text-xs font-bold transition-all"
+                className="bg-[#FFFBE7]/15 text-[#D89A02] hover:bg-[#FFFBE7]/25 px-5 py-2.5 rounded-xl text-xs font-bold transition-all"
               >
                 تغییر به کاربر دیگر
               </button>
               <button 
                 onClick={() => { setCurrentTab('dashboard'); setToastMessage('تغییرات پروفایل ذخیره شد.'); }}
-                className="bg-[#00838F] hover:bg-[#005f6b] text-white px-6 py-2.5 rounded-xl text-xs font-bold transition-all shadow-md"
+                className="bg-[#D89A02] hover:bg-[#D89A02] text-white px-6 py-2.5 rounded-xl text-xs font-bold transition-all shadow-md"
               >
                 بازگشت به داشبورد
               </button>

@@ -175,24 +175,6 @@ export default function App() {
 
           {/* Persona Switcher & Profile Quick View */}
           <div className="flex items-center gap-3">
-            <div className="bg-white/10 rounded-xl p-1 flex items-center gap-1 text-xs">
-              <span className="px-2 text-white/80 hidden lg:inline">کاربر:</span>
-              <button
-                onClick={() => { setCurrentUserKey('ali'); setToastMessage('حساب کاربری روی علی تنظیم شد'); }}
-                className={`px-2.5 py-1 rounded-lg font-medium transition-all ${currentUserKey === 'ali' ? 'bg-white text-[#D89A02] shadow-sm' : 'text-white hover:bg-white/10'}`}
-                title="تغییر به علی (کارآفرین پوشاک)"
-              >
-                علی
-              </button>
-              <button
-                onClick={() => { setCurrentUserKey('sara'); setToastMessage('حساب کاربری روی سارا تنظیم شد'); }}
-                className={`px-2.5 py-1 rounded-lg font-medium transition-all ${currentUserKey === 'sara' ? 'bg-white text-[#D89A02] shadow-sm' : 'text-white hover:bg-white/10'}`}
-                title="تغییر به سارا (مدیر مارکتینگ)"
-              >
-                سارا
-              </button>
-            </div>
-
             <button 
               onClick={() => setCurrentTab('profile')} 
               className="flex items-center gap-2 bg-white/15 hover:bg-white/25 p-1.5 rounded-xl transition-all"

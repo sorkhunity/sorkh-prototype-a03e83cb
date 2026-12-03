@@ -82,7 +82,7 @@ export const STATUS_LABELS: Record<string, string> = {
 export const USERS_DATA: Record<string, UserProfile> = {
   ali: {
     id: 'ali-01',
-    name: 'علی',
+    name: 'کاربر اول',
     age: 26,
     roleTitle: 'کارآفرین استارتاپی',
     avatarUrl: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
@@ -300,7 +300,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     name: 'خرید یک‌باره کمپین',
     price: '۴۹۰,۰۰۰',
     period: 'تومان / یک کمپین کامل',
-    badge: 'پیشنهاد علی 🚀',
+    badge: 'پیشنهاد ویژه 🚀',
     isPopular: true,
     features: [
       'استراتژی کامل و اختصاصی ۷ روزه',
@@ -314,7 +314,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     name: 'اشتراک ماهانه نامحدود',
     price: '۲۹۰,۰۰۰',
     period: 'تومان / ماهانه',
-    badge: 'پیشنهاد سارا ⭐',
+    badge: 'پیشنهاد حرفه‌ای ⭐',
     features: [
       'کمپین‌های نامحدود هوش مصنوعی',
       'دسترسی کامل به تمام مینی‌دوره‌ها و ویدیوها',

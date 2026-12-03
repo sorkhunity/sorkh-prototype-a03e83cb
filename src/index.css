@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-dominant: #00838F;
+    --brand-secondary: #00BCD4;
+    --brand-neutral: #F4F6F8;
+  }
+
+  body {
+    background-color: var(--brand-neutral);
+    color: #1F2937;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+  }
+}
+
+.bg-dominant {
+  background-color: #00838F;
+}
+.text-dominant {
+  color: #00838F;
+}
+.border-dominant {
+  border-color: #00838F;
+}
+
+.bg-secondary-custom {
+  background-color: #00BCD4;
+}
+.text-secondary-custom {
+  color: #00BCD4;
+}
+.border-secondary-custom {
+  border-color: #00BCD4;
+}
+
+.bg-neutral-custom {
+  background-color: #F4F6F8;
+}

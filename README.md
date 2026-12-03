@@ -1,2 +1,8 @@
-# sorkh-prototype-a03e83cb
-کمپینو، پلتفرم آموزش و طراحی کمپین فروش — built with Sorkh.app
+# کمپینو، پلتفرم آموزش و طراحی کمپین فروش 
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```

@@ -210,7 +210,7 @@ export default function App() {
                   <span>دستیار هوشمند فروش کمپینو</span>
                 </div>
                 <h1 className="text-2xl sm:text-4xl font-black tracking-tight leading-snug">
-                  سلام {currentUser.name} عزیز؛ آماده ساخت کمپین بعدی برای «{currentUser.startupName}» هستی؟
+                  سلام رفیق عزیز؛ آماده ساخت کمپین بعدی برای «{currentUser.startupName}» هستی؟
                 </h1>
                 <p className="text-sm sm:text-base text-white/90 leading-relaxed">
                   هدف شما: {currentUser.goal}

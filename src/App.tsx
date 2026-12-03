@@ -7,6 +7,7 @@ import {
   HelpCircle, Settings, LogOut, ArrowUp, ArrowDown, GripVertical
 } from 'lucide-react';
 import { USERS_DATA, MINI_COURSES, INITIAL_CAMPAIGNS, PRICING_PLANS, BUDGET_LABELS, CHANNEL_LABELS, STATUS_LABELS, CampaignStrategy } from './data/mockData';
+import userPhoto_8244518523382bd91b6724_1 from "./assets/user-image-fcf1a473e28244518523382bd91b6724-1";
 
 export default function App() {
   const [currentTab, setCurrentTab] = useState<'dashboard' | 'campaigns' | 'courses' | 'pricing' | 'profile'>('dashboard');
@@ -197,7 +198,7 @@ export default function App() {
               className="flex items-center gap-2 bg-white/15 hover:bg-white/25 p-1.5 rounded-xl transition-all"
               aria-label="پروفایل کاربری"
             >
-              <img src={currentUser.avatarUrl} alt={currentUser.name} className="w-8 h-8 rounded-lg object-cover border border-white/30" />
+              <img src={userPhoto_8244518523382bd91b6724_1} alt="Image" className="w-8 h-8 rounded-lg object-cover border border-white/30 object-contain" />
               <span className="text-sm font-medium hidden sm:inline ms-1">{currentUser.name}</span>
             </button>
           </div>

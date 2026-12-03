@@ -39,3 +39,46 @@
 .bg-neutral-custom {
   background-color: #F4F6F8;
 }
+
+/* Professional high-end UI Polish Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 189, 212, 0.2);
+}
+
+.glass-panel-dark {
+  background: rgba(0, 131, 143, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 189, 212, 0.3);
+}
+
+.shadow-custom-card {
+  box-shadow: 0 10px 25px -5px rgba(0, 131, 143, 0.08), 0 8px 10px -6px rgba(0, 131, 143, 0.04);
+}
+
+.shadow-custom-hover {
+  box-shadow: 0 20px 35px -5px rgba(0, 131, 143, 0.15), 0 10px 15px -5px rgba(0, 131, 143, 0.08);
+}
+
+.transition-smooth {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F6F8;
+}
+::-webkit-scrollbar-thumb {
+  background: #00BCD4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00838F;
+}

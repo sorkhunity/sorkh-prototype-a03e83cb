@@ -261,16 +261,15 @@ export default function App() {
 
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
-                  <span className="text-sm font-medium">نرخ تبدیل قیف فروش</span>
+                  <span className="text-sm font-medium">بدون نیاز به آژانس مارکتینگ</span>
                   <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#111111] flex items-center justify-center">
                     <BarChart2 className="w-5 h-5" />
                   </div>
                 </div>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#D89A02]">{conversionRate}%</span>
-                  <span className="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+۸.۴٪ نسبت به هفته پیش</span>
+                <div className="my-1">
+                  <span className="text-lg font-bold text-[#D89A02] leading-relaxed">استقلال کامل در راه‌اندازی کمپین‌ها</span>
                 </div>
-                <p className="text-xs text-gray-500 mt-2">محاسبه دقیق از کل کمپین‌های معتبر (بدون احتساب پیش‌نویس‌ها)</p>
+                <p className="text-xs text-gray-600 mt-2 leading-relaxed">با هوش مصنوعی کمپینو بدون پرداخت هزینه‌های سنگین به آژانس‌ها و طراحان، خودتان در چند دقیقه کمپین حرفه‌ای بسازید.</p>
               </div>
 
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">

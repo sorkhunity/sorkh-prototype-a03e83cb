@@ -85,7 +85,7 @@ export const USERS_DATA: Record<string, UserProfile> = {
     name: 'کاربر اول',
     age: 26,
     roleTitle: 'کارآفرین استارتاپی',
-    avatarUrl: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
+    avatarUrl: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg',
     startupName: 'استارتاپ پوشاک پاک',
     goal: 'ساخت کمپین ارزان و سریع بدون نیاز به متخصص گران‌قیمت',
     pain: 'عدم توانایی مالی در استخدام آژانس مارکتینگ',
@@ -160,7 +160,7 @@ export const MINI_COURSES: MiniCourse[] = [
     duration: '۶۰ دقیقه',
     lessonsCount: 5,
     progress: 40,
-    image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
+    image: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg',
     description: 'آموزش ساخت قیف‌های اتوماتیک اینستاگرام و ایمیل مارکتینگ با کمک ابزارهای هوش مصنوعی.',
     lessons: [
       {
@@ -212,7 +212,7 @@ export const MINI_COURSES: MiniCourse[] = [
     duration: '۳۵ دقیقه',
     lessonsCount: 3,
     progress: 0,
-    image: '/__l5e/assets-v1/1976ccb6-1d2e-4dd1-8031-88f332e16f8a/prototype-finance.jpg',
+    image: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg',
     description: 'چگونه سالن وبینار یا لایو اینستاگرام را با صدها خریدار آماده پرواز کنید.',
     lessons: [
       {

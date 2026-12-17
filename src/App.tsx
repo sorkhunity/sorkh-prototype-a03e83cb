@@ -474,11 +474,7 @@ export default function App() {
             <div className="space-y-6">
               {/* Detailed Days View with Keyboard / Move Support */}
               <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
-                {currentCampaign ? (
-                  <div className="text-center py-12 text-gray-500 text-sm">
-                    کمپین «{currentCampaign.title}» انتخاب شده است.
-                  </div>
-                ) : (
+                {!currentCampaign && (
                   <div className="text-center py-16">
                     <p className="text-gray-500 text-sm">لطفاً یک کمپین انتخاب کنید یا کمپین جدیدی بسازید.</p>
                   </div>

@@ -476,40 +476,6 @@ export default function App() {
               <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
                 {currentCampaign ? (
                   <>
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-gray-100 pb-5">
-                      <div>
-                        <div className="flex items-center gap-2 mb-1">
-                          <span className="text-xs font-bold bg-[#FFFBE7]/15 text-[#111111] px-3 py-1 rounded-full">
-                            {STATUS_LABELS[currentCampaign.status] || currentCampaign.status}
-                          </span>
-                          <span className="text-xs text-gray-400">تاریخ ساخت: {currentCampaign.createdAt}</span>
-                        </div>
-                        <h2 className="text-xl font-black text-gray-900">{currentCampaign.title}</h2>
-                        <p className="text-xs text-gray-600 mt-1">محصول: <span className="font-semibold">{currentCampaign.productName}</span> | بودجه: <span className="font-semibold">{BUDGET_LABELS[currentCampaign.budget] || currentCampaign.budget}</span></p>
-                      </div>
-
-                      <div className="flex items-center gap-2">
-                        <button 
-                          onClick={() => {
-                            navigator.clipboard?.writeText(currentCampaign.days.map(d => `روز ${d.day}: ${d.title}\n${d.copy}\n`).join('\n'));
-                            setToastMessage('متن کامل کل کمپین کپی شد!');
-                          }}
-                          className="bg-[#FFFBE7]/15 hover:bg-[#FFFBE7]/25 text-[#111111] text-xs font-bold px-4 py-2.5 rounded-xl transition-all flex items-center gap-1.5"
-                        >
-                          <FileText className="w-4 h-4" />
-                          <span>کپی کل سناریو</span>
-                        </button>
-                        <button 
-                          onClick={() => handleDeleteCampaign(currentCampaign.id)}
-                          className="text-red-500 hover:bg-red-50 p-2.5 rounded-xl transition-all"
-                          title="حذف کمپین"
-                          aria-label="حذف کمپین"
-                        >
-                          <Trash2 className="w-4 h-4" />
-                        </button>
-                      </div>
-                    </div>
-
                     {/* Target Audience Note */}
                     <div className="bg-[#FFFBE7]/10 p-4 rounded-2xl text-xs text-[#111111] flex items-center justify-between">
                       <div>

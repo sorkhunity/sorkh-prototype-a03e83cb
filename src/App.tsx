@@ -274,16 +274,15 @@ export default function App() {
 
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
-                  <span className="text-sm font-medium">امتیاز یادگیری (XP)</span>
+                  <span className="text-sm font-medium">سناریوهای آماده و تست‌شده</span>
                   <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#111111] flex items-center justify-center">
                     <Award className="w-5 h-5" />
                   </div>
                 </div>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#D89A02]">{currentUser.points}</span>
-                  <span className="text-xs font-semibold text-[#111111] bg-[#FFFBE7]/10 px-2 py-0.5 rounded-full">سطح پیشرفته</span>
+                  <span className="text-lg font-bold text-[#D89A02] leading-relaxed">افزایش نرخ تبدیل فروش</span>
                 </div>
-                <p className="text-xs text-gray-500 mt-2">نشانگر میزان تسلط شما بر تکینک‌های قلاب ذهنی و کپی‌رایتینگ</p>
+                <p className="text-xs text-gray-500 mt-2">دسترسی به الگوهای بازاریابی برنده برای جذب مشتری بدون نیاز به تجربه قبلی در کپی‌رایتینگ</p>
               </div>
 
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">

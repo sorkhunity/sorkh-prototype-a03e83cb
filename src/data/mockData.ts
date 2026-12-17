@@ -1,4 +1,4 @@
-import { UserProfile, MiniCourse, CampaignStrategy, PricingPlan } from './types';
+import { UserProfile, MiniCourse, CampaignStrategy, PricingPlan } from '../types';
 
 export const BUDGET_LABELS: Record<string, string> = {
   budget_low: 'کم (زیر ۲ میلیون تومان)',

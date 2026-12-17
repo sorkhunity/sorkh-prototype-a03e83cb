@@ -6,7 +6,8 @@ import {
   Trash2, Edit3, X, Menu, Shield, RefreshCw, BarChart2, Star, Check,
   HelpCircle, Settings, LogOut, ArrowUp, ArrowDown, GripVertical
 } from 'lucide-react';
-import { USERS_DATA, MINI_COURSES, INITIAL_CAMPAIGNS, PRICING_PLANS, BUDGET_LABELS, CHANNEL_LABELS, STATUS_LABELS, CampaignStrategy } from './data/mockData';
+import { USERS_DATA, MINI_COURSES, INITIAL_CAMPAIGNS, PRICING_PLANS, BUDGET_LABELS, CHANNEL_LABELS, STATUS_LABELS } from './data/mockData';
+import { CampaignStrategy } from './types';
 import userPhoto_8244518523382bd91b6724_1 from "./assets/user-image-fcf1a473e28244518523382bd91b6724-1";
 
 export default function App() {

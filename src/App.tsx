@@ -292,11 +292,11 @@ export default function App() {
                     <BookOpen className="w-5 h-5" />
                   </div>
                 </div>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#D89A02]">{currentUser.completedLessonsCount}</span>
-                  <span className="text-xs font-semibold text-gray-600 bg-gray-100 px-2 py-0.5 rounded-full">از ۲۴ درس کل</span>
+                <div className="flex flex-col gap-1">
+                  <span className="text-base font-bold text-gray-900 leading-snug">یادگیری فشرده و بدون تلفات وقت</span>
+                  <span className="text-xs text-gray-600">مهارت‌های ضروری فروش در چند دقیقه بدون نیاز به تماشای ساعت‌ها ویدیو</span>
                 </div>
-                <p className="text-xs text-gray-500 mt-2">آموزش‌های کاربردی ۵ دقیقه‌ای برای رشد سریع استارتاپ</p>
+                <p className="text-xs text-gray-500 mt-2">یادگیری سریع مهارت‌های عملیاتی برای پیاده‌سازی فوری در کسب‌وکار</p>
               </div>
             </div>
 

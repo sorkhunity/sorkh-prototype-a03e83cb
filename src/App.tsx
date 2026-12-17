@@ -475,82 +475,9 @@ export default function App() {
               {/* Detailed Days View with Keyboard / Move Support */}
               <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
                 {currentCampaign ? (
-                  <>
-                    {/* Target Audience Note */}
-                    <div className="bg-[#FFFBE7]/10 p-4 rounded-2xl text-xs text-[#111111] flex items-center justify-between">
-                      <div>
-                        <span className="font-bold">مخاطب هدف: </span>
-                        <span>{currentCampaign.targetAudience}</span>
-                      </div>
-                      <span className="text-[11px] bg-white px-2.5 py-1 rounded-lg font-medium">قیف ۷ روزه هوشمند</span>
-                    </div>
-
-                    {/* Days List with Real Keyboard / Menu Alternative for Moving Items */}
-                    <div className="space-y-4">
-                      <div className="flex items-center justify-between">
-                        <h3 className="text-sm font-bold text-gray-800">سناریوی روزانه کمپین (با قابلیت جابجایی ترتیبی)</h3>
-                        <span className="text-xs text-gray-400">برای جابجایی از دکمه‌های بالا/پایین استفاده کنید</span>
-                      </div>
-
-                      <div className="space-y-3">
-                        {currentCampaign.days.map((d, index) => (
-                          <div key={d.day} className="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-[#FFFBE7] transition-all bg-gray-50/40">
-                            <div className="flex items-center justify-between mb-2">
-                              <div className="flex items-center gap-2">
-                                <span className="w-7 h-7 rounded-xl bg-[#D89A02] text-[#111111] flex items-center justify-center text-xs font-bold">
-                                  {d.day}
-                                </span>
-                                <h4 className="text-sm font-bold text-gray-900">{d.title}</h4>
-                              </div>
-
-                              <div className="flex items-center gap-2">
-                                <span className="text-xs bg-white text-[#D89A02] px-2.5 py-1 rounded-lg border border-[#FFFBE7]/30 font-medium">
-                                  {CHANNEL_LABELS[d.channel] || d.channel}
-                                </span>
-
-                                {/* Keyboard / Menu alternative for moving items */}
-                                <div className="flex items-center gap-1 bg-white border border-gray-200 rounded-lg p-0.5">
-                                  <button
-                                    onClick={() => handleMoveDay(currentCampaign.id, index, 'up')}
-                                    disabled={index === 0}
-                                    className="p-1 hover:bg-gray-100 rounded text-gray-600 disabled:opacity-30"
-                                    title="انتقال به روز قبل"
-                                    aria-label="انتقال به روز قبل"
-                                  >
-                                    <ArrowUp className="w-3.5 h-3.5" />
-                                  </button>
-                                  <button
-                                    onClick={() => handleMoveDay(currentCampaign.id, index, 'down')}
-                                    disabled={index === currentCampaign.days.length - 1}
-                                    className="p-1 hover:bg-gray-100 rounded text-gray-600 disabled:opacity-30"
-                                    title="انتقال به روز بعد"
-                                    aria-label="انتقال به روز بعد"
-                                  >
-                                    <ArrowDown className="w-3.5 h-3.5" />
-                                  </button>
-                                </div>
-                              </div>
-                            </div>
-
-                            <p className="text-xs text-gray-600 mb-3"><span className="font-semibold text-gray-700">اقدام اجرایی:</span> {d.action}</p>
-                            
-                            <div className="bg-white p-3.5 rounded-xl border border-gray-200 text-xs text-gray-800 relative group">
-                              <p className="font-mono">{d.copy}</p>
-                              <button 
-                                onClick={() => {
-                                  navigator.clipboard?.writeText(d.copy);
-                                  setToastMessage(`متن روز ${d.day} کپی شد!`);
-                                }}
-                                className="absolute top-2 left-2 bg-[#FFFBE7]/10 hover:bg-[#FFFBE7]/20 text-[#111111] px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all"
-                              >
-                                کپی متن
-                              </button>
-                            </div>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </>
+                  <div className="text-center py-12 text-gray-500 text-sm">
+                    کمپین «{currentCampaign.title}» انتخاب شده است.
+                  </div>
                 ) : (
                   <div className="text-center py-16">
                     <p className="text-gray-500 text-sm">لطفاً یک کمپین انتخاب کنید یا کمپین جدیدی بسازید.</p>

@@ -244,16 +244,19 @@ export default function App() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">
                 <div className="flex items-center justify-between text-gray-500 mb-2">
-                  <span className="text-sm font-medium">کمپین‌های فعال</span>
+                  <span className="text-sm font-medium">صرفه‌جویی در هزینه</span>
                   <div className="w-10 h-10 rounded-xl bg-[#FFFBE7]/10 text-[#111111] flex items-center justify-center">
                     <Layers className="w-5 h-5" />
                   </div>
                 </div>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-black text-[#D89A02]">{campaigns.filter(c => c.status === 'active').length}</span>
-                  <span className="text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">+۲ کمپین این ماه</span>
+                <div>
+                  <h4 className="text-lg font-black text-[#2F363F] mb-1">بدون نیاز به کمپین‌دیزاینر</h4>
+                  <p className="text-xs text-gray-600 leading-relaxed">با هوش مصنوعی کمپینو دیگر نیازی به پرداخت هزینه‌های سنگین و استخدام آژانس یا طراح کمپین ندارید.</p>
                 </div>
-                <p className="text-xs text-gray-500 mt-2">رشد پایداری در جذب مشتریان از طریق اینستاگرام و تلگرام</p>
+                <div className="mt-3 pt-2 border-t border-gray-100 flex items-center justify-between text-xs text-emerald-700 font-semibold">
+                  <span>صرفه‌جویی ۱۰۰٪ در دستمزد</span>
+                  <span className="bg-emerald-50 px-2 py-0.5 rounded-full">اقتصادی و هوشمند</span>
+                </div>
               </div>
 
               <div className="bg-white p-5 rounded-2xl shadow-sm border border-[#FFFBE7]/20 flex flex-col justify-between">

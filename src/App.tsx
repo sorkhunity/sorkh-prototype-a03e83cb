@@ -470,32 +470,9 @@ export default function App() {
             )}
 
             {/* Campaign Selection Tabs & Details */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-              {/* Left Column: List of Campaigns */}
-              <div className="bg-white rounded-3xl p-5 shadow-sm border border-[#FFFBE7]/20 space-y-3">
-                <h3 className="text-sm font-bold text-[#D89A02] px-2">لیست کمپین‌های شما ({campaigns.length})</h3>
-                <div className="space-y-2">
-                  {campaigns.map(camp => (
-                    <div 
-                      key={camp.id}
-                      onClick={() => setSelectedCampaignId(camp.id)}
-                      className={`p-4 rounded-2xl cursor-pointer transition-all border ${selectedCampaignId === camp.id ? 'bg-[#FFFBE7]/10 border-[#D89A02] shadow-xs' : 'bg-gray-50/50 border-gray-100 hover:bg-gray-100'}`}
-                    >
-                      <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-bold bg-white text-[#D89A02] px-2 py-0.5 rounded-md border border-[#FFFBE7]/30">
-                          {STATUS_LABELS[camp.status] || camp.status}
-                        </span>
-                        <span className="text-[11px] text-gray-400">{camp.createdAt}</span>
-                      </div>
-                      <h4 className="text-sm font-bold text-gray-900 mb-1">{camp.title}</h4>
-                      <p className="text-xs text-gray-500 truncate">محصول: {camp.productName}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Right 2 Columns: Detailed Days View with Keyboard / Move Support */}
-              <div className="lg:col-span-2 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
+            <div className="space-y-6">
+              {/* Detailed Days View with Keyboard / Move Support */}
+              <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
                 {currentCampaign ? (
                   <>
                     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-gray-100 pb-5">

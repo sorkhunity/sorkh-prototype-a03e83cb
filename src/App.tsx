@@ -300,59 +300,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Getting Started Checklist */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20">
-              <div className="flex items-center justify-between mb-6">
-                <div>
-                  <h2 className="text-lg font-bold text-[#D89A02]">چک‌لیست شروع سریع موفقیت</h2>
-                  <p className="text-xs text-gray-500">گام‌های کلیدی برای تسلط کامل بر سیستم کمپینو و راه‌اندازی اولین فروش موفق</p>
-                </div>
-                <div className="text-xs font-bold text-[#111111] bg-[#FFFBE7]/15 px-3 py-1.5 rounded-xl">
-                  ۳ از ۴ گام انجام شده (۷۵٪)
-                </div>
-              </div>
-              
-              <div className="space-y-3">
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
-                  <div className="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-sm">✓</div>
-                  <div className="flex-1">
-                    <h3 className="text-sm font-bold text-gray-900">تکمیل پروفایل و شناخت هدف بیزینس</h3>
-                    <p className="text-xs text-gray-600">مشخص کردن نام استارتاپ ({currentUser.startupName}) و چالش‌های مارکتینگ</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
-                  <div className="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-sm">✓</div>
-                  <div className="flex-1">
-                    <h3 className="text-sm font-bold text-gray-900">مشاهده مینی‌دوره «مهندسی قلاب ذهنی»</h3>
-                    <p className="text-xs text-gray-600">آشنایی با اصول تیترنویسی و جلب توجه مخاطب در ۳ ثانیه اول</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
-                  <div className="w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-sm">✓</div>
-                  <div className="flex-1">
-                    <h3 className="text-sm font-bold text-gray-900">ساخت اولین کمپین هوشمند فروش ۷ روزه</h3>
-                    <p className="text-xs text-gray-600">طراحی سناریو روزانه برای محصول با کمک هوش مصنوعی</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#FFFBE7]/10 border border-[#FFFBE7]/30">
-                  <div className="w-7 h-7 rounded-full bg-[#D89A02] text-[#111111] flex items-center justify-center font-bold text-sm">۴</div>
-                  <div className="flex-1">
-                    <h3 className="text-sm font-bold text-[#D89A02]">انتشار سناریو روز اول در اینستاگرام یا تلگرام</h3>
-                    <p className="text-xs text-gray-600">کپی کردن متن هوشمند و قرار دادن آن در پلتفرم مد نظر برای جذب اولین لید</p>
-                  </div>
-                  <button 
-                    onClick={() => setCurrentTab('campaigns')}
-                    className="text-xs font-bold bg-[#D89A02] text-[#111111] px-4 py-2 rounded-xl hover:bg-[#D89A02] transition-all"
-                  >
-                    اجرا و کپی متون
-                  </button>
-                </div>
-              </div>
-            </div>
-
             {/* Recent Campaigns Preview */}
             <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20">
               <div className="flex items-center justify-between mb-6">

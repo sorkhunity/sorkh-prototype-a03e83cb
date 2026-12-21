@@ -62,6 +62,12 @@ export interface CampaignStrategy {
   targetAudience: string;
   createdAt: string;
   status: string;
+  offerDetails?: {
+    hookHeadline: string;
+    irresistiblePromise: string;
+    coreValueProposition: string;
+    urgencyDriver: string;
+  };
   funnelStages?: FunnelStage[];
   kpis?: CampaignKPI[];
   budgetAllocation?: BudgetAllocationItem[];

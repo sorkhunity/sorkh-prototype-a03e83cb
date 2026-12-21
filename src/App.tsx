@@ -470,17 +470,79 @@ export default function App() {
               </div>
             )}
 
-            {/* Campaign Selection Tabs & Details */}
+              {/* Campaign Selection Tabs & Details */}
             <div className="space-y-6">
-              {/* Detailed Days View with Keyboard / Move Support */}
               <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
-                {currentCampaign ? (
-                  <div className="text-center py-12 text-gray-500 text-sm">
-                    کمپین «{currentCampaign.title}» انتخاب شده است.
+                <div className="flex items-center justify-between border-b border-gray-100 pb-4">
+                  <h3 className="text-base font-black text-[#D89A02] flex items-center gap-2">
+                    <Megaphone className="w-5 h-5 text-[#D89A02]" />
+                    <span>کمپین‌های ساخته‌شده ({campaigns.length})</span>
+                  </h3>
+                  <span className="text-xs text-gray-500 font-medium">نمایش لحظه‌ای کمپین‌های فعال و ایجادشده</span>
+                </div>
+
+                {campaigns.length > 0 ? (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    {campaigns.map(camp => (
+                      <div 
+                        key={camp.id} 
+                        onClick={() => setCurrentCampaignId(camp.id)}
+                        className={`p-5 rounded-2xl border transition-all cursor-pointer flex flex-col justify-between gap-4 ${
+                          currentCampaign?.id === camp.id 
+                            ? 'border-[#D89A02] bg-[#FFFBE7]/30 shadow-md ring-2 ring-[#D89A02]/20' 
+                            : 'border-gray-200 hover:border-[#D89A02]/50 bg-white'
+                        }`}
+                      >
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="text-xs font-bold bg-[#D89A02]/15 text-[#111111] px-2.5 py-1 rounded-lg">
+                              {BUDGET_LABELS[camp.budget] || camp.budget}
+                            </span>
+                            <span className="text-xs text-gray-500">{camp.createdAt}</span>
+                          </div>
+                          <h4 className="font-bold text-gray-900 text-base">{camp.title}</h4>
+                          <p className="text-xs text-gray-600 line-clamp-1"><strong className="text-gray-900">محصول:</strong> {camp.productName}</p>
+                          <p className="text-xs text-gray-600 line-clamp-1"><strong className="text-gray-900">مخاطب:</strong> {camp.targetAudience}</p>
+                        </div>
+                        <div className="pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                          <span>{camp.days.length} روز برنامه اجرایی</span>
+                          <span className="font-bold text-[#D89A02] hover:underline">
+                            {currentCampaign?.id === camp.id ? 'کمپین فعال ✓' : 'مشاهده سناریو ←'}
+                          </span>
+                        </div>
+                      </div>
+                    ))}
                   </div>
                 ) : (
-                  <div className="text-center py-16">
-                    <p className="text-gray-500 text-sm">لطفاً یک کمپین انتخاب کنید یا کمپین جدیدی بسازید.</p>
+                  <div className="text-center py-12">
+                    <p className="text-gray-500 text-sm">هنوز هیچ کمپینی ساخته نشده است. از فرم بالا اولین کمپین خود را بسازید!</p>
+                  </div>
+                )}
+
+                {currentCampaign && (
+                  <div className="mt-8 pt-6 border-t border-gray-100 space-y-4">
+                    <div className="flex items-center justify-between">
+                      <h4 className="font-black text-gray-900 text-lg flex items-center gap-2">
+                        <span>جزئیات و سناریو ۷ روزه کمپین:</span>
+                        <span className="text-[#D89A02] font-bold">«{currentCampaign.title}»</span>
+                      </h4>
+                      <span className="text-xs bg-green-50 text-green-700 px-3 py-1 rounded-full font-bold">فعال</span>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                      {currentCampaign.days.map((dayItem, idx) => (
+                        <div key={idx} className="bg-gray-50/80 p-4 rounded-2xl border border-gray-200/60 space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="text-xs font-bold bg-[#D89A02] text-[#111111] px-2 py-0.5 rounded-md">روز {dayItem.day}</span>
+                            <span className="text-xs text-gray-500">{CHANNEL_LABELS[dayItem.channel] || dayItem.channel}</span>
+                          </div>
+                          <h5 className="font-bold text-sm text-gray-800">{dayItem.title}</h5>
+                          <p className="text-xs text-gray-600"><strong className="text-gray-700">اقدام:</strong> {dayItem.action}</p>
+                          <div className="bg-white p-2.5 rounded-xl border border-gray-100 text-xs text-gray-700 italic">
+                            «{dayItem.copy}»
+                          </div>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 )}
               </div>

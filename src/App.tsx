@@ -355,11 +355,52 @@ export default function App() {
               </div>
               <button 
                 onClick={() => setIsCreatingCampaign(true)}
-                className="bg-[#D89A02] hover:bg-[#D89A02] text-[#111111] font-bold px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-2"
+                className="bg-[#D89A02] hover:bg-yellow-500 text-[#111111] font-bold px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-2"
               >
                 <Plus className="w-5 h-5" />
                 <span>ساخت کمپین جدید با هوش مصنوعی</span>
               </button>
+            </div>
+
+            {/* Campaigns Library Grid */}
+            <div className="bg-white p-6 rounded-3xl shadow-sm border border-gray-100 space-y-4">
+              <div className="flex items-center justify-between">
+                <h2 className="text-base font-bold text-gray-800 flex items-center gap-2">
+                  <Megaphone className="w-5 h-5 text-[#D89A02]" />
+                  <span>لیست کمپین‌های ساخته‌شده ({campaigns.length})</span>
+                </h2>
+                <span className="text-xs text-gray-400">کلیک روی هر کمپین برای مشاهده جزئیات کامل و سناریو</span>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {campaigns.map(camp => {
+                  const isSelected = selectedCampaignId === camp.id;
+                  return (
+                    <div 
+                      key={camp.id}
+                      onClick={() => setSelectedCampaignId(camp.id)}
+                      className={`p-5 rounded-2xl border transition-all cursor-pointer flex flex-col justify-between gap-4 ${isSelected ? 'border-[#D89A02] bg-[#FFFBE7]/30 ring-2 ring-[#D89A02]/20' : 'border-gray-200 hover:border-gray-300 bg-white'}`}
+                    >
+                      <div className="space-y-2">
+                        <div className="flex items-center justify-between">
+                          <span className={`text-[10px] px-2.5 py-1 rounded-full font-bold ${camp.status === 'active' ? 'bg-emerald-100 text-emerald-700' : camp.status === 'completed' ? 'bg-blue-100 text-blue-700' : 'bg-amber-100 text-amber-700'}`}>
+                            {STATUS_LABELS[camp.status] || camp.status}
+                          </span>
+                          <span className="text-xs text-gray-400">{camp.createdAt}</span>
+                        </div>
+                        <h3 className="text-base font-bold text-gray-900">{camp.title}</h3>
+                        <p className="text-xs text-gray-600 line-clamp-1"><strong className="text-gray-700">محصول:</strong> {camp.productName}</p>
+                        <p className="text-xs text-gray-500 line-clamp-1"><strong className="text-gray-700">مخاطب:</strong> {camp.targetAudience}</p>
+                      </div>
+
+                      <div className="flex items-center justify-between pt-3 border-t border-gray-100 text-xs text-[#D89A02] font-medium">
+                        <span>۷ روز سناریو آماده</span>
+                        <span className="underline">مشاهده جزئیات &larr;</span>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
 
             {/* Campaign Creator Modal / Panel */}

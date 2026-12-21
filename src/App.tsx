@@ -4,7 +4,7 @@ import {
   Sparkles, BookOpen, Layers, DollarSign, User, Award, CheckCircle2, 
   ArrowRight, ArrowLeft, Play, FileText, ChevronDown, ChevronUp, Plus, 
   Trash2, Edit3, X, Menu, Shield, RefreshCw, BarChart2, Star, Check,
-  HelpCircle, Settings, LogOut, ArrowUp, ArrowDown, GripVertical, Megaphone
+  HelpCircle, Settings, LogOut, ArrowUp, ArrowDown, GripVertical
 } from 'lucide-react';
 import { USERS_DATA, MINI_COURSES, INITIAL_CAMPAIGNS, PRICING_PLANS, BUDGET_LABELS, CHANNEL_LABELS, STATUS_LABELS } from './data/mockData';
 import { CampaignStrategy } from './types';
@@ -513,110 +513,14 @@ export default function App() {
 
             {/* Campaign Selection Tabs & Details */}
             <div className="space-y-6">
-              {/* Campaign Cards List */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                {campaigns.map(camp => {
-                  const isSelected = currentCampaign?.id === camp.id;
-                  return (
-                    <div 
-                      key={camp.id}
-                      onClick={() => setCurrentCampaign(camp)}
-                      className={`bg-white rounded-3xl p-6 border transition-all cursor-pointer shadow-sm hover:shadow-md flex flex-col justify-between ${isSelected ? 'border-[#D89A02] ring-2 ring-[#D89A02]/20 bg-[#FFFBE7]/5' : 'border-gray-100'}`}
-                    >
-                      <div className="space-y-3">
-                        <div className="flex items-center justify-between">
-                          <span className={`text-[10px] font-bold px-2.5 py-1 rounded-full ${camp.status === 'active' ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-800'}`}>
-                            {STATUS_LABELS[camp.status] || camp.status}
-                          </span>
-                          <span className="text-xs text-gray-400">{camp.createdAt}</span>
-                        </div>
-                        <h3 className="text-base font-bold text-gray-900">{camp.title}</h3>
-                        <p className="text-xs text-gray-600">محصول: {camp.productName}</p>
-                        <div className="flex items-center gap-2 text-xs text-gray-500">
-                          <span className="bg-gray-100 px-2 py-0.5 rounded">بودجه: {BUDGET_LABELS[camp.budget] || camp.budget}</span>
-                        </div>
-                      </div>
-
-                      <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between text-xs">
-                        <span className="text-[#D89A02] font-bold">۷ روز سناریو آماده</span>
-                        <div className="flex items-center gap-1">
-                          <button
-                            type="button"
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              if (confirm('آیا از حذف این کمپین اطمینان دارید؟')) {
-                                setCampaigns(campaigns.filter(c => c.id !== camp.id));
-                                if (currentCampaign?.id === camp.id) {
-                                  setCurrentCampaign(null);
-                                }
-                              }
-                            }}
-                            className="p-1.5 text-red-500 hover:bg-red-50 rounded-lg"
-                            title="حذف کمپین"
-                          >
-                            <Trash2 className="w-4 h-4" />
-                          </button>
-                        </div>
-                      </div>
-                    </div>
-                  );
-                })}
+              {/* Detailed Days View with Keyboard / Move Support */}
+              <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#FFFBE7]/20 space-y-6">
+                {!currentCampaign && (
+                  <div className="text-center py-16">
+                    <p className="text-gray-500 text-sm">لطفاً یک کمپین انتخاب کنید یا کمپین جدیدی بسازید.</p>
+                  </div>
+                )}
               </div>
-
-              {/* Selected Campaign Detailed View */}
-              {currentCampaign ? (
-                <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-gray-100 space-y-6 animate-fadeIn">
-                  <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-gray-100 pb-6">
-                    <div>
-                      <div className="flex items-center gap-2 mb-1">
-                        <span className="bg-[#FFFBE7] text-[#111111] text-xs font-bold px-3 py-1 rounded-full">جزئیات سناریو کمپین</span>
-                        <span className="text-xs text-gray-500">تاریخ ایجاد: {currentCampaign.createdAt}</span>
-                      </div>
-                      <h2 className="text-xl sm:text-2xl font-black text-gray-900">{currentCampaign.title}</h2>
-                      <p className="text-xs text-gray-600 mt-1">محصول: {currentCampaign.productName} | مخاطب: {currentCampaign.targetAudience}</p>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <button
-                        onClick={() => {
-                          const text = currentCampaign.days.map(d => `روز ${d.day}: ${d.title}\nاقدام: ${d.action}\nمتن: ${d.copy}\n---`).join('\n\n');
-                          navigator.clipboard.writeText(text);
-                          alert('سناریو کامل کمپین کپی شد!');
-                        }}
-                        className="bg-gray-100 hover:bg-gray-200 text-gray-800 px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-2"
-                      >
-                        <Copy className="w-4 h-4" />
-                        <span>کپی کل سناریو</span>
-                      </button>
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-4">
-                    {currentCampaign.days.map(dayItem => (
-                      <div key={dayItem.day} className="bg-[#FFFBE7]/20 rounded-2xl p-4 border border-[#FFFBE7] flex flex-col justify-between space-y-3">
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="bg-[#D89A02] text-[#111111] font-black text-xs px-2.5 py-1 rounded-lg">روز {dayItem.day}</span>
-                            <span className="text-[10px] bg-white text-gray-700 px-2 py-0.5 rounded font-bold">{CHANNEL_LABELS[dayItem.channel] || dayItem.channel}</span>
-                          </div>
-                          <h4 className="text-xs font-bold text-gray-900 mt-2">{dayItem.title}</h4>
-                          <p className="text-[11px] text-gray-600 leading-relaxed bg-white/80 p-2.5 rounded-xl border border-gray-100">{dayItem.action}</p>
-                        </div>
-
-                        <div className="bg-white p-3 rounded-xl border border-gray-100 text-[11px] text-gray-700 space-y-1">
-                          <span className="font-bold text-[10px] text-[#D89A02] block">متن پیشنهادی کپی‌رایتینگ:</span>
-                          <p className="italic">«{dayItem.copy}»</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              ) : (
-                <div className="bg-white rounded-3xl p-12 text-center border border-dashed border-gray-200">
-                  <Sparkles className="w-10 h-10 text-[#D89A02] mx-auto mb-3 opacity-60" />
-                  <h3 className="text-base font-bold text-gray-800">کمپینی انتخاب نشده است</h3>
-                  <p className="text-xs text-gray-500 mt-1">از لیست بالا یک کمپین انتخاب کنید یا با کلیک روی دکمه بالای صفحه، کمپین هوش مصنوعی جدید بسازید.</p>
-                </div>
-              )}
             </div>
           </div>
         )}

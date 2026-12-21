@@ -30,6 +30,28 @@ export interface CampaignDay {
   action: string;
   channel: string;
   copy: string;
+  smsScript?: string;
+  storyScript?: string;
+}
+
+export interface FunnelStage {
+  stageName: string;
+  objective: string;
+  tactic: string;
+  conversionTarget: string;
+}
+
+export interface CampaignKPI {
+  metric: string;
+  target: string;
+  description: string;
+}
+
+export interface BudgetAllocationItem {
+  channel: string;
+  percentage: number;
+  estimatedBudget: string;
+  expectedRoi: string;
 }
 
 export interface CampaignStrategy {
@@ -40,6 +62,11 @@ export interface CampaignStrategy {
   targetAudience: string;
   createdAt: string;
   status: string;
+  funnelStages?: FunnelStage[];
+  kpis?: CampaignKPI[];
+  budgetAllocation?: BudgetAllocationItem[];
+  landingPageHeadline?: string;
+  landingPageBulletPoints?: string[];
   days: CampaignDay[];
 }
 

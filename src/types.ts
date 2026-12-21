@@ -1,3 +1,9 @@
+export interface CampaignQnAMessage {
+  id: string;
+  question: string;
+  answer: string;
+  timestamp: string;
+}
 export interface Exercise {
   id: string;
   title: string;
@@ -99,3 +105,11 @@ export interface UserProfile {
   completedLessonsCount: number;
   activeCampaignsCount: number;
 }
+
+export interface CampaignQnAMessage {
+  id: string;
+  sender: 'user' | 'ai';
+  text: string;
+  timestamp: string;
+}
+

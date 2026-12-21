@@ -4,7 +4,7 @@ import {
   Sparkles, BookOpen, Layers, DollarSign, User, Award, CheckCircle2, 
   ArrowRight, ArrowLeft, Play, FileText, ChevronDown, ChevronUp, Plus, 
   Trash2, Edit3, X, Menu, Shield, RefreshCw, BarChart2, Star, Check,
-  HelpCircle, Settings, LogOut, ArrowUp, ArrowDown, GripVertical
+  HelpCircle, Settings, LogOut, ArrowUp, ArrowDown, GripVertical, Megaphone
 } from 'lucide-react';
 import { USERS_DATA, MINI_COURSES, INITIAL_CAMPAIGNS, PRICING_PLANS, BUDGET_LABELS, CHANNEL_LABELS, STATUS_LABELS } from './data/mockData';
 import { CampaignStrategy } from './types';

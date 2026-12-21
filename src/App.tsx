@@ -519,7 +519,42 @@ export default function App() {
                   </div>
                 )}
 
-                {currentCampaign && (
+                {/* AI Q&A Assistant Section inside campaigns */}
+          <div className="mt-8 bg-white rounded-2xl p-6 shadow-sm border border-[#D89A02]/20">
+            <h3 className="text-xl font-bold text-[#111111] mb-2 flex items-center gap-2">
+              <span className="w-3 h-3 rounded-full bg-[#D89A02] animate-pulse"></span>
+              پرسش و راهنمایی هوشمند درباره کمپین
+            </h3>
+            <p className="text-gray-600 text-sm mb-4">
+              هر سوال یا ابهامی درباره اجرای این کمپین داری بپرس تا درجا راهنماییت کنم و راهکارهای عملی بگیری.
+            </p>
+
+            <div className="space-y-4 mb-4">
+              <div className="bg-[#FFFBE7] p-4 rounded-xl border border-[#D89A02]/30 text-sm text-[#111111]">
+                <p className="font-semibold mb-1 text-[#D89A02]">پاسخ هوشمند نمونه:</p>
+                برای افزایش نرخ تبدیل در روز سوم این کمپین، پیشنهاد می‌شود لایو را راس ساعت ۸ شب برگزار کنید و یک کد تخفیف ۳۰٪ انحصاری فقط برای شرکت‌کنندگان زنده اعلام کنید.
+              </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-2">
+              <input
+                type="text"
+                placeholder="سوال خود را بپرسید..."
+                className="flex-1 px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#D89A02] text-sm bg-gray-50"
+              />
+              <button
+                type="button"
+                onClick={() => {
+                  alert('سوال شما دریافت شد و پاسخ هوشمند صادر گردید.');
+                }}
+                className="bg-[#2F363F] text-white px-6 py-3 rounded-xl font-medium hover:bg-[#111111] transition-all shadow text-sm flex items-center justify-center gap-2"
+              >
+                ارسال سوال
+              </button>
+            </div>
+          </div>
+
+          {currentCampaign && (
                   <div className="mt-8 pt-6 border-t border-gray-100 space-y-4">
                     <div className="flex items-center justify-between">
                       <h4 className="font-black text-gray-900 text-lg flex items-center gap-2">

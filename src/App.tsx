@@ -28,7 +28,6 @@ export default function App() {
 
   // Selected Campaign for Drag / Keyboard reordering or editing
   const [selectedCampaignId, setSelectedCampaignId] = useState<string>(INITIAL_CAMPAIGNS[0].id);
-  const currentCampaign = campaigns.find(c => c.id === selectedCampaignId) || campaigns[0];
   const [activeCourseId, setActiveCourseId] = useState<string | null>(null);
 
   // Keyboard reorder modal or active day selector

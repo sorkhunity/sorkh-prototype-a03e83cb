@@ -113,51 +113,7 @@ export default function App() {
     setToastMessage('کمپین با موفقیت حذف شد.');
   };
 
-  const [campaignQnAMessages, setCampaignQnAMessages] = useState<CampaignQnAMessage[]>([
-    {
-      id: 'qna-1',
-      sender: 'ai',
-      text: 'برای افزایش نرخ تبدیل در روز سوم این کمپین، پیشنهاد می‌شود لایو را راس ساعت ۸ شب برگزار کنید و یک کد تخفیف ۳۰٪ انحصاری فقط برای شرکت‌کنندگان زنده اعلام کنید.',
-      timestamp: 'الان'
-    }
-  ]);
-  const [qnaInput, setQnaInput] = useState('');
-  const [isQnaLoading, setIsQnaLoading] = useState(false);
-
-  const handleSendQnA = (e?: React.FormEvent) => {
-    if (e) e.preventDefault();
-    if (!qnaInput.trim() || isQnaLoading) return;
-
-    const userText = qnaInput.trim();
-    const newUserMsg: CampaignQnAMessage = {
-      id: 'q-' + Date.now(),
-      sender: 'user',
-      text: userText,
-      timestamp: 'همین الان'
-    };
-
-    setCampaignQnAMessages(prev => [...prev, newUserMsg]);
-    setQnaInput('');
-    setIsQnaLoading(true);
-
-    setTimeout(() => {
-      let aiReplyText = `پاسخ هوشمند برای «${userText}»: پیشنهاد می‌کنیم با توجه به نوع مخاطب این کمپین، روی ساخت حس فوریت در ساعات پایانی روز تمرکز کنید و پیام یادآوری را با تخفیف محدود ارسال نمایید.`;
-      if (userText.includes('ساعت') || userText.includes('زمان')) {
-        aiReplyText = 'بهترین زمان انتشار محتوا در این کمپین بین ساعت ۱۸ الی ۲۱ است که بیشترین میزان آنگِیجمنت (درگیری) مخاطبان ثبت شده است.';
-      } else if (userText.includes('بودجه') || userText.includes('هزینه')) {
-        aiReplyText = 'برای بودجه‌های محدود، پیشنهاد می‌شود ۷۰٪ توان خود را روی ارگانیک و استوری‌های تعاملی اینستاگرام و ۳۰٪ را روی کمپین معرفی در کانال‌های همکار بگذارید.';
-      }
-
-      const newAiMsg: CampaignQnAMessage = {
-        id: 'ai-' + Date.now(),
-        sender: 'ai',
-        text: aiReplyText,
-        timestamp: 'همین الان'
-      };
-      setCampaignQnAMessages(prev => [...prev, newAiMsg]);
-      setIsQnaLoading(false);
-    }, 800);
-  };
+  const currentCampaign = campaigns.find(c => c.id === selectedCampaignId) || campaigns[0];
 
   return (
     <div className="min-h-dvh flex flex-col bg-[#FFFBE7] text-[#111111] font-sans selection:bg-[#FFFBE7]/30" dir="rtl">
